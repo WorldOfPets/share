@@ -2,6 +2,7 @@
 ### FreeCodeCamp https://www.freecodecamp.org/
 ### (Linux and GIT) LabexIO https://labex.io/
 ### Kaggle https://kaggle.com
+### Теория: https://read.vectoredu.space/login
 ---
 ### Требования к репозиторию 
 Структура: <img width="947" height="349" alt="image" src="https://github.com/user-attachments/assets/8bb21a52-2c91-4082-b868-0ab2b186a63e" />
